@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #27376F;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+@font-face {
+  font-family: 'Noto Serif SC Black';
+  src: url('/fonts/NotoSerifSC-Black-subset.woff2') format('woff2');
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans SC Bold';
+  src: url('/fonts/NotoSansSC-Bold-subset.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
