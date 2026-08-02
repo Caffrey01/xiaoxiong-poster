@@ -79,7 +79,7 @@ export async function renderPoster({ avatar, avatarFile, nickname, joinDate }) {
   const canvas = document.createElement('canvas')
   canvas.width = CANVAS_W
   canvas.height = CANVAS_H
-  const ctx = canvas.getContext('2d', { alpha: false })
+  const ctx = canvas.getContext('2d')
 
   await waitForFonts()
 
