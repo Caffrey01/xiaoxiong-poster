@@ -8,7 +8,7 @@ const LAYOUT = {
     radius: 194,
   },
   name: {
-    center: [470, 995],
+    center: [470, 1015],
     fontSize2: 102,
     fontSize3: 78,
     fontSize4: 64,
